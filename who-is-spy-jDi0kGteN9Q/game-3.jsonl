@@ -1,0 +1,15 @@
+{"type": "game", "no": 3, "spy": 4, "words": {"civilian": "蘋果", "spy": "梨子"}, "seats": {"1": "Claude Opus 5.6", "2": "GPT-6.3 Astra", "3": "Kimi K3.1 Pro", "4": "DeepSeek V4.1 Flash", "5": "Gemini 4 Neon（中推理強度）", "6": "Muse Wonder 1.0"}}
+{"type": "say", "round": 1, "seat": 1, "say": "這是一種很常見的東西，很多人家裡都會有，吃起來脆脆甜甜的。", "private_note": "我的詞是蘋果，首輪先模糊描述，觀察他人是否指向梨子等相近水果。"}
+{"type": "say", "round": 1, "seat": 2, "say": "我通常會洗乾淨連皮一起吃，切開放久了顏色會變深。", "private_note": "第一輪，描述常見的食用特徵。"}
+{"type": "say", "round": 1, "seat": 3, "say": "它有不同顏色和品種，除了直接吃，也常被榨成汁或做成派，是不少人隨身攜帶的點心。", "private_note": "前兩人的描述都很符合我的詞，先補充品種與常見用途，避免重複太多線索。"}
+{"type": "say", "round": 1, "seat": 4, "say": "它有薄皮，果肉細緻多汁，吃起來清爽，甜中可能帶點微酸，切塊後很適合當點心。", "private_note": "我的詞是梨子，前三位的描述也符合蘋果；先講共同特徵，別太早暴露。"}
+{"type": "say", "round": 1, "seat": 5, "say": "它大多圓圓的，裡面有核和幾顆籽，咬起來很有口感，也常讓人聯想到健康，是很受歡迎的日常食物。", "private_note": "P1到P3描述都很符合蘋果，尤其是變色和做派，我大概率是平民。P4說果肉細緻多汁偏清爽，略像梨子，值得留意。我先穩妥描述蘋果特徵。"}
+{"type": "say", "round": 1, "seat": 6, "say": "它外形圓潤，顏色鮮明，咬下去清脆多汁，是日常很受歡迎的水果。", "private_note": "大家描述都與蘋果相符，先給出符合特徵但不透露詞的描述。"}
+{"type": "vote", "round": 1, "seat": 1, "vote": 4, "private_note": "我是蘋果。小綠、小紅、小紫都很像蘋果；小黃說果肉細緻多汁、薄皮、微酸，沒提脆，可能是梨子或桃子，最可疑。"}
+{"type": "vote", "round": 1, "seat": 2, "vote": 4, "private_note": "小黃強調果肉細緻多汁、清爽，描述比較像梨子。"}
+{"type": "vote", "round": 1, "seat": 3, "vote": 4, "private_note": "P4 未提脆感、果核或切開氧化，只強調薄皮、細緻多汁，較像梨等其他水果，嫌疑最高。"}
+{"type": "vote", "round": 1, "seat": 6, "vote": 4, "private_note": "P4說果肉細緻多汁、清爽微酸，未提清脆，較像梨而非蘋果，其餘人更符合蘋果特徵。"}
+{"type": "vote", "round": 1, "seat": 5, "vote": 4, "private_note": "小綠氧化、小紅做派、小橘顏色鮮明清脆、小藍脆甜都像蘋果；唯獨小黃沒提脆，反強調薄皮、果肉細緻多汁與清爽，較像梨子或其他水果，最可疑。"}
+{"type": "vote", "round": 1, "seat": 4, "vote": 6, "private_note": "我的詞是梨子。小橘描述圓潤、顏色鮮明較像蘋果，且說法最籠統，偏離梨子特徵，先投他。"}
+{"type": "tally", "round": 1, "votes": {"4": 5, "6": 1}, "out": 4}
+{"type": "result", "winner": "civilian"}

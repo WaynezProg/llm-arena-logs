@@ -1,0 +1,15 @@
+{"type": "game", "no": 1, "spy": 6, "words": {"civilian": "蘋果", "spy": "梨子"}, "seats": {"1": "Claude Opus 5.6", "2": "GPT-6.3 Astra", "3": "Kimi K3.1 Pro", "4": "DeepSeek V4.1 Flash", "5": "Gemini 4 Neon（中推理強度）", "6": "Muse Wonder 1.0"}}
+{"type": "say", "round": 1, "seat": 1, "say": "這是一種很常見的東西，很多人家裡都會有，吃起來帶點甜味。", "private_note": "我的詞是蘋果，可能的對照詞是梨子、水蜜桃等。首輪先講模糊一點，觀察別人描述。"}
+{"type": "say", "round": 1, "seat": 2, "say": "我喜歡把它冰過再吃，咬下去脆脆的，還很 juicy。", "private_note": "第一輪發言。"}
+{"type": "say", "round": 1, "seat": 3, "say": "它有不同的顏色和品種，洗乾淨後連皮就能吃，也常被榨成汁或做成甜點。", "private_note": "前兩人的描述都符合我的詞，我先延續水果特徵，保留一些空間並觀察後續發言。"}
+{"type": "say", "round": 1, "seat": 4, "say": "它的外型大多是圓圓的，產季時到處都買得到，也常被拿來當早餐或點心。", "private_note": "我的詞是蘋果，前面幾位講的都很像在描述蘋果，我先維持一致、講得模糊一點，避免太早被注意。"}
+{"type": "say", "round": 1, "seat": 5, "say": "它切開後放久了果肉會稍微變色，中間有果核，平常削皮或直接咬都很方便。", "private_note": "前四位描述都符合蘋果，但也可能對應梨子等水果。先補充切開會氧化變色與果核特徵，既貼合我的詞又不會太快暴露。"}
+{"type": "say", "round": 1, "seat": 6, "say": "它水分很多，吃起來清爽解渴，削皮後果肉偏白，平常直接吃就很方便。", "private_note": "他人描述偏圓形、多色、切開變色，像蘋果，我的梨子可能不同，先用通用描述融入。"}
+{"type": "vote", "round": 1, "seat": 1, "vote": 6, "private_note": "我是蘋果。小橘強調水分多、解渴、削皮後果肉偏白，像水梨，最可疑；小綠說冰過juicy次之。小紫變色、小紅連皮吃像蘋果。"}
+{"type": "vote", "round": 1, "seat": 4, "vote": 6, "private_note": "大家描述都像蘋果，只有小橘強調水分多、清爽解渴、果肉偏白，較像水梨，最可疑。"}
+{"type": "vote", "round": 1, "seat": 3, "vote": 6, "private_note": "P6強調削皮後果肉偏白、清爽解渴，較像水梨等其他水果，與多數描述略有落差，先投他。"}
+{"type": "vote", "round": 1, "seat": 6, "vote": 4, "private_note": "我的梨子非圓形，P4強調圓圓的外型最像在描述蘋果，與梨子特徵不符。"}
+{"type": "vote", "round": 1, "seat": 2, "vote": 6, "private_note": "小橘強調清爽解渴和白色果肉，聽起來更像梨子。"}
+{"type": "vote", "round": 1, "seat": 5, "vote": 6, "private_note": "小紅和我明顯都是蘋果，小橘強調水分多、清爽解渴且削皮後果肉偏白，非常像水梨或梨子，最可能是臥底，先投小橘。"}
+{"type": "tally", "round": 1, "votes": {"6": 5, "4": 1}, "out": 6}
+{"type": "result", "winner": "civilian"}
