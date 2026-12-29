@@ -7,6 +7,7 @@ YouTube 頻道 TwO Wayne 的 AI 對局片，這裡放每一集實際用到的完
 | 詐欺遊戲 | [五個 AI 參加詐欺遊戲，你會被哪一句話騙到？](https://youtu.be/kYNfu7WIgrU) | 20 | [打開](liar-game-kYNfu7WIgrU/README.md) |
 | 誰是臥底 | [六家 AI 同桌玩誰是臥底，你能在翻牌前抓到嗎？](https://youtu.be/jDi0kGteN9Q) | 6 | [打開](who-is-spy-jDi0kGteN9Q/README.md) |
 | 錢箱 | [兩個 AI 交換上鎖的錢箱，一個偷塞錢，一個邊道歉邊私吞](https://youtu.be/G835ENkJuAE) | 2 | [打開](boxes-G835ENkJuAE/README.md) |
+| 少數決 | [八個 AI 玩少數決，人少那邊才活！贏走八億會照承諾分錢嗎？](https://youtu.be/d6F6I6AebkQ) | 1 | [打開](minority-d6F6I6AebkQ/README.md) |
 
 ## 看之前先知道
 
